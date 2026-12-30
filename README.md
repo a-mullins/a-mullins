@@ -1,4 +1,4 @@
-## Hi there 👋
+## Migrated to Codeberg
 
 <!--
 **a-mullins/a-mullins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Hello. If you are looking for something that was once here, it is probably on [Codeberg](https://codeberg.org/alm/) now.
+
+You can also try my [website](https://alm4x.com/code) for patches, etc.
