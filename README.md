@@ -15,6 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hello. If you are looking for something that was once here, it is probably on [Codeberg](https://codeberg.org/alm/) now.
+Hello.
+
+If you are looking for something that was once here, it is probably on [Codeberg](https://codeberg.org/alm/) now.
 
 You can also try my [website](https://alm4x.com/code) for patches, etc.
